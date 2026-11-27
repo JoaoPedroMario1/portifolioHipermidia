@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>João Pedro Mario – Portfólio</title>
+  <meta name="description" content="Portfólio de João Pedro Mario, estudante de Tecnologia em Sistemas para Internet no IFSP Birigui.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="astro" id="astro" aria-hidden="true"></div>
+
+  <main>
+
+    <header class="topo">
+      <img class="foto-perfil" src="./imagens/fotoperfil.jpeg" alt="Foto de João Pedro Mario">
+
+      <div class="apresentacao">
+        <p class="saudacao" id="saudacao">Olá</p>
+        <h1>João Pedro Mario</h1>
+
+        <dl class="dados">
+          <div>
+            <dt>Idade</dt>
+            <dd>24 anos</dd>
+          </div>
+          <div>
+            <dt>Curso</dt>
+            <dd>Tecnologia em Sistemas para Internet</dd>
+          </div>
+          <div>
+            <dt>Instituição</dt>
+            <dd>IFSP, campus Birigui</dd>
+          </div>
+        </dl>
+
+        <p class="intro">
+          Portfólio para exibir os trabalhos realizados na disciplina de Hipermídia Digital e outros.
+        </p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Trabalhos</h2>
+      <ul class="lista">
+        <li>
+          <h3>Áudio</h3>
+          <p>Gravação e tratamento de áudio.</p>
+        </li>
+        <li>
+          <h3>Primeiro vídeo com IA</h3>
+          <p>Vídeo produzido utilizando IA, a partir de referências de fotos e vídeos reais do campus.</p>
+        </li>
+        <li>
+          <h3>Vídeo gravado e editado</h3>
+          <p>Vídeo gravado e editado no DaVinci Resolve, utilizando diversos efeitos.</p>
+        </li>
+        <li>
+          <h3>Jogo feito com JavaScript</h3>
+          <p>Jogo Tetris desenvolvido utilizando HTML, CSS e JavaScript.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Vídeo produzido com IA</h2>
+
+      <figure class="video">
+        <div class="caixa cheia">
+          <video controls preload="metadata" src="./imagens/video_institucional.mp4"></video>
+        </div>
+        <figcaption>Vídeo gerado com IA a partir de fotos e vídeos reais do campus.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Áudio para propaganda</h2>
+
+      <figure class="audio">
+        <audio controls preload="metadata" src="./imagens/audio.mp3"></audio>
+        <figcaption>Gravação e tratamento de áudio para propaganda.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Vídeo editado com DaVinci Resolve</h2>
+
+      <figure class="video">
+        <div class="caixa cheia">
+          <iframe
+            src="https://www.youtube.com/embed/hbTGkh0FDyE"
+            title="Vídeo de tema livre, editado no DaVinci Resolve"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <figcaption>Vídeo gravado e editado no DaVinci Resolve, com diversos efeitos.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Jogo feito com JavaScript</h2>
+
+      <figure class="slot video">
+        <div class="caixa cheia">
+          <img src="imagens/tetris.png" alt="Tela do jogo Tetris">
+        </div>
+        <figcaption>Tetris desenvolvido com HTML, CSS e JavaScript. Clique na imagem para ampliar.</figcaption>
+      </figure>
+    </section>
+
+    <footer>
+      <p>João Pedro Mario, Hipermídia Digital, IFSP Birigui</p>
+    </footer>
+
+  </main>
+
+  <div class="simulador" id="simulador">
+    <label for="horario">Simular horário</label>
+    <input type="range" id="horario" min="0" max="23.75" step="0.25" value="12">
+    <output id="horario-texto">12:00</output>
+    <button type="button" id="horario-real">Horário real</button>
+  </div>
+
+  <dialog id="ampliada">
+    <img alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
